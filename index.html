@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 | ApexPlanet Internship</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🚀 ApexPlanet</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <h3>📌 Quick Links</h3>
+            <ul>
+                <li><a href="#">Documentation</a></li>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Feedback</a></li>
+            </ul>
+        </aside>
+
+        <div class="content-area">
+            <section class="form-section">
+                <h2>📞 Contact Us</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name">
+                        <small class="error" id="nameError"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email">
+                        <small class="error" id="emailError"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Enter your message"></textarea>
+                        <small class="error" id="messageError"></small>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                    <p id="formSuccess" class="success"></p>
+                </form>
+            </section>
+
+            <section class="todo-section">
+                <h2>✅ My To-Do List</h2>
+                <div class="todo-input">
+                    <input type="text" id="taskInput" placeholder="Add a new task...">
+                    <button id="addTaskBtn">+ Add Task</button>
+                </div>
+                <ul id="taskList" class="task-list">
+                    <li>Learn HTML, CSS & JavaScript <button class="delete-btn">✖</button></li>
+                    <li>Build Contact Form with Validation <button class="delete-btn">✖</button></li>
+                    <li>Create Responsive Layout <button class="delete-btn">✖</button></li>
+                </ul>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 ApexPlanet Internship | Task 2 - Intermediate Web Development</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
